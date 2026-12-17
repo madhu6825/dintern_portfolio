@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Madhudarshini S - Python Developer, Aspiring Software Engineer and AI Enthusiast.">
+  <title>Madhudarshini S | Developer Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-logo">M<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>Loading my world...</p>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <canvas id="particles"></canvas>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Madhu<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="resume.pdf" download class="nav-resume">
+        Resume <i class="fa-solid fa-download"></i>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="status-dot"></span>
+          Open to opportunities
+        </div>
+
+        <p class="hero-intro">HELLO, WORLD! I'M</p>
+
+        <h1>
+          Madhudarshini
+          <span class="gradient-text">S.</span>
+        </h1>
+
+        <h2 class="hero-role">
+          I'm a <span id="typingText"></span><span class="typing-cursor">|</span>
+        </h2>
+
+        <p class="hero-description">
+          An aspiring software engineer passionate about Python,
+          artificial intelligence and building meaningful digital
+          experiences through technology.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="resume.pdf" download class="btn btn-outline">
+            Download CV <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/madhu6825" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/madhudarshi" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:madhudarshini06@gmail.com" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+       <div class="profile-circle">
+    <img src="image copy.jpeg" class="profile-image" alt="My Photo">
+      </div>
+
+        <div class="floating-card card-python">
+          <i class="fa-brands fa-python"></i>
+          <span>Python</span>
+        </div>
+
+        <div class="floating-card card-code">
+          <i class="fa-solid fa-code"></i>
+          <span>Creative Coding</span>
+        </div>
+
+        <div class="floating-card card-ai">
+          <i class="fa-solid fa-brain"></i>
+          <span>Artificial Intelligence</span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="section-tag">GET TO KNOW ME</p>
+        <h2>About <span class="gradient-text">Me</span></h2>
+        <p>A little introduction about my journey.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>Building my future, <span class="gradient-text">one line of code at a time.</span></h3>
+
+          <p>
+            I am an aspiring software engineer currently pursuing
+            B.Tech in Bioinformatics at SASTRA Deemed University.
+          </p>
+
+          <p>
+            I have developed a strong interest in Python programming,
+            software engineering, artificial intelligence and
+            full-stack development.
+          </p>
+
+          <p>
+            Through internships at CodSoft, VDart and TechnoHacks,
+            I gained practical exposure to programming, application
+            development, automation, debugging and problem-solving.
+          </p>
+
+          <p>
+            My goal is to begin my professional journey in a
+            technology-driven organization where I can contribute,
+            learn and grow as a software engineer.
+          </p>
+
+          <a href="#contact" class="text-link">
+            Let's work together <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div><small>Education</small><h4>B.Tech Bioinformatics</h4></div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-building-columns"></i>
+            <div><small>University</small><h4>SASTRA University</h4></div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><small>Location</small><h4>Trichy, Tamil Nadu</h4></div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-calendar-check"></i>
+            <div><small>Graduation</small><h4>2027</h4></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-tag">MY TECH STACK</p>
+        <h2>Technical <span class="gradient-text">Skills</span></h2>
+        <p>Technologies and tools I have worked with.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-terminal"></i></div>
+          <h3>Programming</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>C</span><span>C++</span>
+            <span>Java (Basics)</span><span>Linux Shell</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Web Development</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span>
+            <span>JavaScript</span><span>Full Stack Basics</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>Computer Science</h3>
+          <div class="skill-tags">
+            <span>DSA Basics</span><span>OOP</span>
+            <span>DBMS</span><span>SDLC</span>
+            <span>Machine Learning Basics</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Data & Bioinformatics</h3>
+          <div class="skill-tags">
+            <span>Pandas</span><span>NumPy</span>
+            <span>Matplotlib</span><span>Seaborn</span>
+            <span>ANOVA</span><span>PCA</span><span>LDA</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span>Git</span><span>GitHub</span>
+            <span>VS Code</span><span>Linux</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Professional Skills</h3>
+          <div class="skill-tags">
+            <span>Problem Solving</span><span>Debugging</span>
+            <span>Teamwork</span><span>Communication</span>
+            <span>Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+      <div class="section-heading reveal">
+        <p class="section-tag">MY JOURNEY</p>
+        <h2>Internship <span class="gradient-text">Experience</span></h2>
+        <p>Practical experience that helped me grow.</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <div class="experience-top">
+              <div>
+                <span class="experience-label">INTERNSHIP 01</span>
+                <h3>Artificial Intelligence Intern</h3>
+                <h4>CodSoft</h4>
+              </div>
+              <i class="fa-solid fa-robot experience-icon"></i>
+            </div>
+            <ul>
+              <li>Developed and debugged Python-based AI mini-projects.</li>
+              <li>Applied machine learning and AI development concepts.</li>
+              <li>Designed, tested and refined program logic.</li>
+              <li>Strengthened logical thinking and problem-solving skills.</li>
+            </ul>
+            <div class="skill-tags"><span>Python</span><span>AI</span><span>Problem Solving</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <div class="experience-top">
+              <div>
+                <span class="experience-label">INTERNSHIP 02</span>
+                <h3>Full Stack Development Intern</h3>
+                <h4>VDart</h4>
+              </div>
+              <i class="fa-solid fa-laptop-code experience-icon"></i>
+            </div>
+            <ul>
+              <li>Gained practical experience in frontend and backend development.</li>
+              <li>Developed a Python-based Mail Merge System.</li>
+              <li>Automated personalized bulk email generation.</li>
+              <li>Designed, tested and debugged application components.</li>
+            </ul>
+            <div class="skill-tags"><span>Python</span><span>Full Stack</span><span>Automation</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <div class="experience-top">
+              <div>
+                <span class="experience-label">INTERNSHIP 03</span>
+                <h3>Python Development Intern</h3>
+                <h4>TechnoHacks</h4>
+              </div>
+              <i class="fa-brands fa-python experience-icon"></i>
+            </div>
+            <ul>
+              <li>Completed Python programming assignments and mini-projects.</li>
+              <li>Improved code quality through debugging.</li>
+              <li>Gained exposure to automation scripting and file handling.</li>
+            </ul>
+            <div class="skill-tags"><span>Python</span><span>File Handling</span><span>Automation</span></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-tag">WHAT I'VE BUILT</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p>Some of my practical work and learning experiences.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-purple">
+            <i class="fa-solid fa-microphone-lines"></i>
+            <span>01 / PYTHON</span>
+          </div>
+          <div class="project-content">
+            <h3>Voice Assistant</h3>
+            <p>A Python-based voice assistant using speech recognition and command processing to automate routine tasks.</p>
+            <div class="skill-tags"><span>Python</span><span>Speech Recognition</span><span>Automation</span></div>
+            <a href="https://github.com/madhu6825" target="_blank" rel="noopener" class="project-link">GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-blue">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            <span>02 / AUTOMATION</span>
+          </div>
+          <div class="project-content">
+            <h3>Mail Merge System</h3>
+            <p>A Python application that automates personalized bulk email generation using file handling.</p>
+            <div class="skill-tags"><span>Python</span><span>File Handling</span><span>Automation</span></div>
+            <a href="https://github.com/madhu6825" target="_blank" rel="noopener" class="project-link">GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-pink">
+            <i class="fa-solid fa-dna"></i>
+            <span>03 / BIOINFORMATICS</span>
+          </div>
+          <div class="project-content">
+            <h3>Heart Failure Biomarker Analysis</h3>
+            <p>Analyzed salivary metabolomics data to identify potential biomarkers using statistical and visualization methods.</p>
+            <div class="skill-tags"><span>Python</span><span>Pandas</span><span>PCA</span><span>LDA</span></div>
+            <a href="https://github.com/madhu6825" target="_blank" rel="noopener" class="project-link">GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-green">
+            <i class="fa-solid fa-wallet"></i>
+            <span>04 / WEB DEVELOPMENT</span>
+          </div>
+          <div class="project-content">
+            <h3>MoneyMate – Expense Tracker</h3>
+            <p>A web application for tracking expenses, managing budgets, viewing charts and monitoring savings goals.</p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Chart.js</span></div>
+            <a href="https://github.com/madhu6825" target="_blank" rel="noopener" class="project-link">GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-orange">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>05 / E-COMMERCE</span>
+          </div>
+          <div class="project-content">
+            <h3>ShopEase – E-Commerce</h3>
+            <p>A responsive shopping website with product categories, search, filtering and shopping cart features.</p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/madhu6825" target="_blank" rel="noopener" class="project-link">GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education-section" id="education">
+      <div class="section-heading reveal">
+        <p class="section-tag">ACADEMIC BACKGROUND</p>
+        <h2>My <span class="gradient-text">Education</span></h2>
+        <p>The foundation behind my journey.</p>
+      </div>
+
+      <div class="education-grid">
+        <div class="education-card reveal">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>2023 – 2027</span>
+          <h3>B.Tech – Bioinformatics</h3>
+          <h4>SASTRA Deemed University</h4>
+          <p>Thanjavur</p>
+          <div class="education-score">CGPA: 7.37</div>
+        </div>
+
+        <div class="education-card reveal">
+          <i class="fa-solid fa-school"></i>
+          <span>2023</span>
+          <h3>Class XII</h3>
+          <h4>Sri Vignesh Vidyalaya</h4>
+          <p>Trichy</p>
+          <div class="education-score">76.8%</div>
+        </div>
+
+        <div class="education-card reveal">
+          <i class="fa-solid fa-book-open"></i>
+          <span>2021</span>
+          <h3>Class X</h3>
+          <h4>Sri Vignesh Vidyalaya</h4>
+          <p>Trichy</p>
+          <div class="education-score">90.8%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section certifications-section">
+      <div class="section-heading reveal">
+        <p class="section-tag">CONTINUOUS LEARNING</p>
+        <h2>My <span class="gradient-text">Certifications</span></h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <i class="fa-solid fa-certificate"></i>
+          <div><h3>Artificial Intelligence Internship</h3><p>CodSoft</p></div>
+        </div>
+        <div class="cert-card reveal">
+          <i class="fa-solid fa-certificate"></i>
+          <div><h3>Full Stack Development Internship</h3><p>VDart</p></div>
+        </div>
+        <div class="cert-card reveal">
+          <i class="fa-solid fa-certificate"></i>
+          <div><h3>Python Development Internship</h3><p>TechnoHacks</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="section-heading reveal">
+        <p class="section-tag">LET'S CONNECT</p>
+        <h2>Have a Project or <span class="gradient-text">Opportunity?</span></h2>
+        <p>I'd love to hear from you. Let's start a conversation.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's build something amazing together.</h3>
+          <p>I am interested in Graduate Engineer Trainee and Software Developer opportunities.</p>
+
+          <a href="mailto:madhudarshini06@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div><small>Email</small><span>madhudarshini06@gmail.com</span></div>
+          </a>
+
+          <a href="tel:+918838130009" class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div><small>Phone</small><span>+91 8838130009</span></div>
+          </a>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><small>Location</small><span>Trichy, Tamil Nadu, India</span></div>
+          </div>
+
+          <div class="social-links contact-socials">
+            <a href="https://github.com/madhu6825" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/madhudarshi" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal">
+          <div class="form-row">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+          </div>
+          <input type="text" id="subject" placeholder="Subject" required>
+          <textarea id="message" rows="6" placeholder="Your Message..." required></textarea>
+          <button type="submit" class="btn btn-primary">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">Madhu<span>.</span></a>
+    <p>Designed & built with passion by Madhudarshini S.</p>
+    <p>© 2026 Madhudarshini S. All Rights Reserved.</p>
+    <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
